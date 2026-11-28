@@ -318,7 +318,7 @@ img, svg { display: block; }
   position: fixed;
   bottom: 0; left: 0; right: 0;
   z-index: 999;
-  background: var(--bg-L1, #12141a);
+  background:  #000000;
   border-top: 1px solid var(--line-base, rgba(57,63,79,0.41));
   height: 60px;
 }
