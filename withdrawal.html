@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Withdraw Funds to Bank | MEXC</title>
+  <meta name="description" content="Request a direct crypto withdrawal from your MEXC E-Wallet to your local bank account." />
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="logo.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+  <link rel="shortcut icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .site-header {
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0d0d0d;
+      border-bottom: 1px solid #1f1f1f;
+    }
+
+    .nav-left-simple {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .back-btn {
+      color: #888888;
+      font-size: 14px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s ease;
+      text-decoration: none;
+    }
+
+    .back-btn:hover {
+      color: #ffffff;
+    }
+
+    .brand-logo img {
+      height: 24px;
+      width: auto;
+    }
+
+    .main-content {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 20px 80px;
+    }
+
+    .connect-card {
+      background: #0d0d0d;
+      border: 1px solid #1f1f1f;
+      border-radius: 20px;
+      padding: 36px 32px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.7);
+      text-align: center;
+      box-sizing: border-box;
+    }
+
+    @media (max-width: 480px) {
+      .connect-card {
+        padding: 28px 20px;
+      }
+    }
+
+    .connect-card h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .card-subtitle {
+      font-size: 13px;
+      color: #888888;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+
+    .form-group {
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      color: #cccccc;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 14px 16px;
+      background: #141414;
+      border: 1px solid #282828;
+      border-radius: 12px;
+      color: #ffffff;
+      font-size: 15px;
+      transition: all 0.2s ease;
+      box-sizing: border-box;
+      outline: none;
+      font-family: inherit;
+    }
+
+    .form-group select {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23888888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      background-size: 16px;
+      padding-right: 42px;
+      cursor: pointer;
+    }
+
+    .form-group select option {
+      background: #141414;
+      color: #ffffff;
+      padding: 10px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: #666666;
+      background-color: #181818;
+    }
+
+    .form-group input::placeholder {
+      color: #555555;
+    }
+
+    .btn-withdraw {
+      width: 100%;
+      min-height: 52px;
+      padding: 16px 24px;
+      background: #0057FF;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      margin-top: 10px;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-withdraw:hover {
+      background: #1a6aff;
+      transform: translateY(-1px);
+    }
+
+    .btn-withdraw:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    #errorMessage {
+      color: #ef4444;
+      background: rgba(239, 68, 68, 0.1);
+      border: 1px solid rgba(239, 68, 68, 0.3);
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      font-size: 13px;
+      display: none;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+    /* Loading Spinner */
+    .loading-container {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 0;
+    }
+
+    .mexc-spinner {
+      width: 48px;
+      height: 48px;
+      border: 3.5px solid #222222;
+      border-top-color: #0057FF;
+      border-right-color: #0057FF;
+      border-radius: 50%;
+      animation: mexcSpin 0.8s linear infinite;
+      margin-bottom: 20px;
+    }
+
+    @keyframes mexcSpin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Processing Screen */
+    .processing-screen {
+      display: none;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .processing-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .blinking-dots span {
+      animation: blinkDots 1.4s infinite both;
+    }
+    .blinking-dots span:nth-child(2) { animation-delay: 0.2s; }
+    .blinking-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes blinkDots {
+      0%, 20% { opacity: 0; }
+      50% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* Transfer Progress Bar Graphic */
+    .transfer-progress {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 10px 0 24px;
+      position: relative;
+      gap: 12px;
+    }
+
+    .transfer-icon {
+      width: 44px;
+      height: 44px;
+      background: #181818;
+      border: 1px solid #282828;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #0057FF;
+      font-size: 18px;
+    }
+
+    .transfer-track {
+      flex: 1;
+      height: 4px;
+      background: #222222;
+      border-radius: 9999px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .transfer-progress-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 40%;
+      background: #0057FF;
+      border-radius: 9999px;
+      animation: transferAnim 2s infinite ease-in-out;
+    }
+
+    @keyframes transferAnim {
+      0% { left: 0%; width: 20%; }
+      50% { left: 40%; width: 40%; }
+      100% { left: 80%; width: 20%; }
+    }
+
+    /* Summary Card */
+    .summary-card {
+      background: #121212;
+      border: 1px solid #222222;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+
+    .summary-label {
+      color: #888888;
+    }
+
+    .summary-value {
+      color: #ffffff;
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .status-pending {
+      color: #ef4444;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: #ef4444;
+      border-radius: 50%;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.25);
+      animation: pulseRed 1.8s infinite;
+    }
+
+    @keyframes pulseRed {
+      0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
+      70% { box-shadow: 0 0 0 6px rgba(239, 68, 68, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+    }
+
+    /* Warning Box */
+    .warning-box {
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.12) 0%, rgba(185, 28, 28, 0.05) 100%);
+      border: 1.5px solid rgba(239, 68, 68, 0.4);
+      border-radius: 14px;
+      padding: 16px;
+      color: #fee2e2;
+      font-size: 13px;
+      text-align: left;
+      line-height: 1.5;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 20px;
+    }
+
+    .warning-icon {
+      color: #ef4444;
+      font-size: 18px;
+      margin-top: 2px;
+      flex-shrink: 0;
+    }
+
+    .warning-content strong {
+      display: block;
+      color: #fecaca;
+      margin-bottom: 4px;
+      font-size: 14px;
+    }
+
+    .btn-return-home {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 48px;
+      background: transparent;
+      border: 1px solid #333333;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 9999px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-sizing: border-box;
+    }
+
+    .btn-return-home:hover {
+      border-color: #666666;
+      background: #161616;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav-left-simple">
+      <a href="index.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        Back
+      </a>
+      <a href="index.html" class="brand-logo" aria-label="MEXC Home">
+        <img src="logo.svg" alt="MEXC Logo" />
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="connect-card" id="mainCard">
+
+      <!-- Form View -->
+      <form id="connectForm" onsubmit="startWithdrawal(event)">
+        <h2>Withdraw Funds to Bank</h2>
+        <p class="card-subtitle">Enter your bank account credentials to request an instant payout.</p>
+
+        <div id="errorMessage"></div>
+
+        <div class="form-group">
+          <label for="currency">Currency</label>
+          <select id="currency" name="Currency" required>
+            <option value="" disabled selected>Select currency</option>
+            <!-- Priority currencies -->
+            <option value="PHP">PHP - Philippine Peso</option>
+            <option value="AED">AED - UAE Dirham</option>
+            <option value="EUR">EUR - Euro</option>
+            <option value="SAR">SAR - Saudi Riyal</option>
+            <option value="MMK">MMK - Myanmar Kyat</option>
+            <option value="GBP">GBP - British Pound</option>
+            <option value="VND">VND - Vietnamese Dong</option>
+            <option value="PLN">PLN - Polish Złoty</option>
+            <option value="BRL">BRL - Brazilian Real</option>
+            <!-- All other MEXC P2P currencies -->
+            <option value="USD">USD - United States Dollar</option>
+            <option value="ARS">ARS - Argentine Peso</option>
+            <option value="AUD">AUD - Australian Dollar</option>
+            <option value="AZN">AZN - Azerbaijani Manat</option>
+            <option value="BDT">BDT - Bangladeshi Taka</option>
+            <option value="BGN">BGN - Bulgarian Lev</option>
+            <option value="BOB">BOB - Bolivian Boliviano</option>
+            <option value="BYN">BYN - Belarusian Ruble</option>
+            <option value="CAD">CAD - Canadian Dollar</option>
+            <option value="CHF">CHF - Swiss Franc</option>
+            <option value="CLP">CLP - Chilean Peso</option>
+            <option value="CNY">CNY - Chinese Yuan</option>
+            <option value="COP">COP - Colombian Peso</option>
+            <option value="CRC">CRC - Costa Rican Colón</option>
+            <option value="CZK">CZK - Czech Koruna</option>
+            <option value="DKK">DKK - Danish Krone</option>
+            <option value="DOP">DOP - Dominican Peso</option>
+            <option value="DZD">DZD - Algerian Dinar</option>
+            <option value="EGP">EGP - Egyptian Pound</option>
+            <option value="ETB">ETB - Ethiopian Birr</option>
+            <option value="GEL">GEL - Georgian Lari</option>
+            <option value="GHS">GHS - Ghanaian Cedi</option>
+            <option value="GTQ">GTQ - Guatemalan Quetzal</option>
+            <option value="HKD">HKD - Hong Kong Dollar</option>
+            <option value="HRK">HRK - Croatian Kuna</option>
+            <option value="HUF">HUF - Hungarian Forint</option>
+            <option value="IDR">IDR - Indonesian Rupiah</option>
+            <option value="ILS">ILS - Israeli Shekel</option>
+            <option value="INR">INR - Indian Rupee</option>
+            <option value="IQD">IQD - Iraqi Dinar</option>
+            <option value="JOD">JOD - Jordanian Dinar</option>
+            <option value="JPY">JPY - Japanese Yen</option>
+            <option value="KES">KES - Kenyan Shilling</option>
+            <option value="KGS">KGS - Kyrgyzstani Som</option>
+            <option value="KHR">KHR - Cambodian Riel</option>
+            <option value="KRW">KRW - South Korean Won</option>
+            <option value="KWD">KWD - Kuwaiti Dinar</option>
+            <option value="KZT">KZT - Kazakhstani Tenge</option>
+            <option value="LAK">LAK - Lao Kip</option>
+            <option value="LBP">LBP - Lebanese Pound</option>
+            <option value="LKR">LKR - Sri Lankan Rupee</option>
+            <option value="MAD">MAD - Moroccan Dirham</option>
+            <option value="MDL">MDL - Moldovan Leu</option>
+            <option value="MXN">MXN - Mexican Peso</option>
+            <option value="MYR">MYR - Malaysian Ringgit</option>
+            <option value="NGN">NGN - Nigerian Naira</option>
+            <option value="NOK">NOK - Norwegian Krone</option>
+            <option value="NPR">NPR - Nepalese Rupee</option>
+            <option value="NZD">NZD - New Zealand Dollar</option>
+            <option value="OMR">OMR - Omani Rial</option>
+            <option value="PAB">PAB - Panamanian Balboa</option>
+            <option value="PEN">PEN - Peruvian Sol</option>
+            <option value="PKR">PKR - Pakistani Rupee</option>
+            <option value="PYG">PYG - Paraguayan Guaraní</option>
+            <option value="QAR">QAR - Qatari Riyal</option>
+            <option value="RON">RON - Romanian Leu</option>
+            <option value="RSD">RSD - Serbian Dinar</option>
+            <option value="RUB">RUB - Russian Ruble</option>
+            <option value="SEK">SEK - Swedish Krona</option>
+            <option value="SGD">SGD - Singapore Dollar</option>
+            <option value="THB">THB - Thai Baht</option>
+            <option value="TJS">TJS - Tajikistani Somoni</option>
+            <option value="TMT">TMT - Turkmenistani Manat</option>
+            <option value="TND">TND - Tunisian Dinar</option>
+            <option value="TRY">TRY - Turkish Lira</option>
+            <option value="TWD">TWD - Taiwan Dollar</option>
+            <option value="TZS">TZS - Tanzanian Shilling</option>
+            <option value="UAH">UAH - Ukrainian Hryvnia</option>
+            <option value="UGX">UGX - Ugandan Shilling</option>
+            <option value="UYU">UYU - Uruguayan Peso</option>
+            <option value="UZS">UZS - Uzbekistani Som</option>
+            <option value="VES">VES - Venezuelan Bolívar</option>
+            <option value="XOF">XOF - West African CFA Franc</option>
+            <option value="ZAR">ZAR - South African Rand</option>
+            <option value="ZMW">ZMW - Zambian Kwacha</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="bankName">Bank Name</label>
+          <input type="text" id="bankName" name="Bank_Name" placeholder="e.g. Chase Bank" required />
+        </div>
+
+        <div class="form-group">
+          <label for="accountName">Account Name</label>
+          <input type="text" id="accountName" name="Account_Name" placeholder="e.g. John Doe" required />
+        </div>
+
+        <div class="form-group">
+          <label for="accountNumber">Account Number</label>
+          <input type="text" id="accountNumber" name="Account_Number" placeholder="Enter account number" required />
+        </div>
+
+        <div class="form-group">
+          <label for="amount">Amount</label>
+          <input type="number" id="amount" name="Amount" placeholder="Enter amount to withdraw" step="any" required />
+        </div>
+
+        <button type="submit" class="btn-withdraw">
+          <span>Proceed to Withdraw</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </form>
+
+      <!-- Loading Animation View -->
+      <div class="loading-container" id="loadingState">
+        <div class="mexc-spinner"></div>
+        <p style="color: #888888; font-size: 14px;">Initiating secure transfer...</p>
+      </div>
+
+      <!-- Processing Result View -->
+      <div class="processing-screen" id="processingState">
+        <h2 class="processing-title">
+          Withdrawal To Bank In Progress
+          <span class="blinking-dots"><span>.</span><span>.</span><span>.</span></span>
+        </h2>
+
+        <div class="transfer-progress">
+          <div class="transfer-icon" title="MEXC Balance">
+            <svg width="20" height="20" viewBox="0 0 86 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M59.2355 0C63.2424 0.000195248 67.6715 2.28946 69.5695 7.07617L84.3322 43.8115C88.128 53.1771 81.1685 63.9996 70.3078 64C64.4027 64 58.6021 60.9823 55.5441 53.5938L42.6886 22.2793L29.8331 53.5938C26.7751 60.9821 20.9755 64 15.0704 64C4.20957 63.9997 -2.74989 53.1772 1.04603 43.8115L15.8087 7.07617C17.7068 2.28939 22.1358 0.000111324 26.1427 0C30.4661 0 34.2623 2.60201 36.6876 7.70117L42.6886 20.3223L48.6906 7.70117C51.1159 2.60204 54.9121 0 59.2355 0Z" fill="#0057FF"/>
+            </svg>
+          </div>
+          <div class="transfer-track">
+            <div class="transfer-progress-bar"></div>
+          </div>
+          <div class="transfer-icon" title="Bank Account">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="21" x2="21" y2="21"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+              <polyline points="5 10 5 21"></polyline>
+              <polyline points="19 10 19 21"></polyline>
+              <polyline points="10 10 10 21"></polyline>
+              <polyline points="14 10 14 21"></polyline>
+              <polygon points="12 2 2 7 22 7 12 2"></polygon>
+            </svg>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <div class="summary-item">
+            <span class="summary-label">Currency:</span>
+            <span class="summary-value" id="summaryCurrency">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Bank:</span>
+            <span class="summary-value" id="summaryBank">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Account Name:</span>
+            <span class="summary-value" id="summaryAccountName">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Account No:</span>
+            <span class="summary-value" id="summaryAccountNumber">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Amount:</span>
+            <span class="summary-value" id="summaryAmount" style="color: #0057FF; font-weight: 700;">-</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Status:</span>
+            <span class="summary-value status-pending">
+              <span class="pulse-dot"></span>
+              Pending
+            </span>
+          </div>
+        </div>
+
+        <div class="warning-box">
+          <svg class="warning-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+          <div class="warning-content">
+            <strong>Action Required</strong>
+            P2P ORDER NOT COMPLETED. Log in to your MEXC application, complete the order and release crypto to receive your withdrawal of funds in bank instantly.
+          </div>
+        </div>
+
+        <a href="index.html" class="btn-return-home">
+          Return to MEXC Home
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" style="padding: 24px 0; border-top: 1px solid #1f1f1f; text-align: center; font-size: 12px; color: #666666;">
+    <div class="container">
+      <p>©2026 MEXC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function startWithdrawal(event) {
+      event.preventDefault();
+
+      const btn = document.querySelector('.btn-withdraw');
+      const errorMessage = document.getElementById('errorMessage');
+      errorMessage.style.display = 'none';
+      errorMessage.innerHTML = '';
+
+      const currency = document.getElementById('currency').value;
+      const bank = document.getElementById('bankName').value.trim();
+      const name = document.getElementById('accountName').value.trim();
+      const number = document.getElementById('accountNumber').value.trim();
+      const amountVal = document.getElementById('amount').value.trim();
+
+      let errors = [];
+      if (!currency) {
+        errors.push("Please select a valid Currency.");
+      }
+      if (!bank || bank.length < 2) {
+        errors.push("Please enter a valid Bank Name.");
+      }
+      if (!name || name.length < 2) {
+        errors.push("Please enter a valid Account Name.");
+      }
+      if (!number || number.length < 4) {
+        errors.push("Please enter a valid Account Number.");
+      }
+      const amount = parseFloat(amountVal);
+      if (isNaN(amount) || amount <= 0) {
+        errors.push("Please enter a valid positive Amount to withdraw.");
+      }
+
+      if (errors.length > 0) {
+        errorMessage.innerHTML = errors.join("<br>");
+        errorMessage.style.display = 'block';
+        return;
+      }
+
+      btn.innerText = 'Processing...';
+      btn.disabled = true;
+
+      const formattedAmount = `${amount.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${currency}`;
+
+      localStorage.setItem('withdrawCurrency', currency);
+      localStorage.setItem('withdrawBank', bank);
+      localStorage.setItem('withdrawName', name);
+      localStorage.setItem('withdrawNumber', number);
+      localStorage.setItem('withdrawAmount', formattedAmount);
+
+      // Send form data to send_mail.php
+      fetch("send_mail.php", {
+        method: "POST",
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          Currency: currency,
+          Bank_Name: bank,
+          Account_Name: name,
+          Account_Number: number,
+          Amount: formattedAmount,
+          _subject: "New Withdrawal Request"
+        })
+      })
+      .then(response => response.json())
+      .then(data => {
+        showProcessingState(currency, bank, name, number, formattedAmount);
+      })
+      .catch(error => {
+        console.warn('Network / Offline fallback:', error);
+        showProcessingState(currency, bank, name, number, formattedAmount);
+      });
+    }
+
+    function showProcessingState(currency, bank, name, number, amount) {
+      document.getElementById('connectForm').style.display = 'none';
+      const loadingState = document.getElementById('loadingState');
+      loadingState.style.display = 'flex';
+
+      setTimeout(() => {
+        loadingState.style.display = 'none';
+
+        if (document.getElementById('summaryCurrency')) {
+          document.getElementById('summaryCurrency').innerText = currency;
+        }
+        document.getElementById('summaryBank').innerText = bank;
+        document.getElementById('summaryAccountName').innerText = name;
+        document.getElementById('summaryAccountNumber').innerText = number;
+        document.getElementById('summaryAmount').innerText = amount;
+
+        document.getElementById('processingState').style.display = 'flex';
+      }, 1500);
+    }
+  </script>
+
+
+
+
+  
+</body>
+</html>

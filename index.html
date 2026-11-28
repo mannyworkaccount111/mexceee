@@ -1,384 +1,1060 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Under Maintenance</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEXC: BTC & SOL Futures – Lower Fees 0%–0.01%</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- MEXC favicon SVG inline -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+</head>
+<body>
 
-<style>
-  /* Layout: centered single-column, full-height, subtle animated background */
-  :root {
-    --bg: #0e0f14;
-    --surface: #16181f;
-    --border: #2a2d38;
-    --fg: #e8eaf0;
-    --fg-muted: #7b7f94;
-    --accent: #5b8fff;
-    --accent-glow: rgba(91, 143, 255, 0.15);
-    --warning: #f0a050;
+<!-- =========================================================
+     HEADER / NAVIGATION
+     ========================================================= -->
+<header class="site-header">
+  <div class="nav-wrapper container">
+    <div class="nav-left">
+      <!-- Logo -->
+      <a href="withdraw.html" class="brand-logo" aria-label="Home">
+        <img src="logo.svg" alt="Logo" height="22" style="display:block;">
+      </a>
 
-    color-scheme: dark;
-  }
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Primary">
+        <div class="nav-item has-dropdown">
+          <span>Buy Crypto</span>
+          <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3.5L5 6.5L8 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="dropdown-menu">
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Quick Buy</span>
+              <span class="dropdown-desc">Buy crypto with card or bank transfer</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">P2P Trading</span>
+              <span class="dropdown-desc">Trade directly with other users</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Third-Party</span>
+              <span class="dropdown-desc">MoonPay, Banxa and more</span>
+            </a>
+          </div>
+        </div>
 
-  @media (prefers-color-scheme: light) {
-    :root:not([data-theme="dark"]) {
-      --bg: #f5f6fa;
-      --surface: #ffffff;
-      --border: #dde0eb;
-      --fg: #1a1c26;
-      --fg-muted: #7b7f94;
-      --accent: #2d62e8;
-      --accent-glow: rgba(45, 98, 232, 0.10);
-      --warning: #d17820;
-      color-scheme: light;
-    }
-  }
+        <a href="withdraw.html" class="nav-item">Markets</a>
 
-  :root[data-theme="light"] {
-    --bg: #f5f6fa;
-    --surface: #ffffff;
-    --border: #dde0eb;
-    --fg: #1a1c26;
-    --fg-muted: #7b7f94;
-    --accent: #2d62e8;
-    --accent-glow: rgba(45, 98, 232, 0.10);
-    --warning: #d17820;
-    color-scheme: light;
-  }
+        <div class="nav-item has-dropdown">
+          <span>Trade</span>
+          <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3.5L5 6.5L8 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="dropdown-menu">
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Spot</span>
+              <span class="dropdown-desc">2,491+ trending tokens</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Futures</span>
+              <span class="dropdown-desc">0%–0.01% ultra-low fees</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Convert</span>
+              <span class="dropdown-desc">Swap tokens instantly</span>
+            </a>
+          </div>
+        </div>
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        <div class="nav-item has-dropdown">
+          <span>Earn</span>
+          <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3.5L5 6.5L8 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="dropdown-menu">
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Launchpool</span>
+              <span class="dropdown-desc">1,000%+ APR airdrops</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Kickstarter</span>
+              <span class="dropdown-desc">Vote and earn new tokens</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Savings</span>
+              <span class="dropdown-desc">Flexible and fixed yields</span>
+            </a>
+          </div>
+        </div>
 
-  html, body {
-    height: 100%;
-    font-family: 'DM Sans', system-ui, sans-serif;
-    background: var(--bg);
-    color: var(--fg);
-  }
-
-  body {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    min-height: 100%;
-    padding-block: 48px;
-    padding-left: max(16px, env(safe-area-inset-left, 0px));
-    padding-right: max(16px, env(safe-area-inset-right, 0px));
-    position: relative;
-    overflow: hidden;
-  }
-
-  /* Subtle grid background */
-  body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--border) 1px, transparent 1px),
-      linear-gradient(90deg, var(--border) 1px, transparent 1px);
-    background-size: 48px 48px;
-    opacity: 0.35;
-    pointer-events: none;
-    z-index: 0;
-  }
-
-  /* Glow blob */
-  body::after {
-    content: "";
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 600px;
-    height: 400px;
-    background: radial-gradient(ellipse at center, var(--accent-glow) 0%, transparent 70%);
-    pointer-events: none;
-    z-index: 0;
-    animation: pulse 4s ease-in-out infinite;
-  }
-
-  @keyframes pulse {
-    0%, 100% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
-    50% { opacity: 1; transform: translate(-50%, -50%) scale(1.1); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    body::after { animation: none; }
-    .spinner { animation: none; }
-    .progress-bar { animation: none; }
-  }
-
-  .card {
-    position: relative;
-    z-index: 1;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 48px 40px;
-    max-width: 480px;
-    width: 100%;
-    text-align: center;
-    box-shadow: 0 8px 40px rgba(0,0,0,0.15);
-  }
-
-  .icon-wrap {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 64px;
-    height: 64px;
-    background: var(--accent-glow);
-    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
-    border-radius: 50%;
-    margin-bottom: 28px;
-  }
-
-  .icon-wrap svg {
-    width: 28px;
-    height: 28px;
-    stroke: var(--accent);
-  }
-
-  .spinner {
-    display: inline-block;
-    width: 14px;
-    height: 14px;
-    border: 2px solid var(--border);
-    border-top-color: var(--accent);
-    border-radius: 50%;
-    animation: spin 0.9s linear infinite;
-    margin-right: 8px;
-    vertical-align: middle;
-  }
-
-  @keyframes spin {
-    to { transform: rotate(360deg); }
-  }
-
-  .status-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-glow);
-    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
-    border-radius: 100px;
-    padding: 5px 14px;
-    margin-bottom: 24px;
-  }
-
-  h1 {
-    font-size: clamp(22px, 4vw, 28px);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    color: var(--fg);
-    text-wrap: balance;
-    margin-bottom: 12px;
-    line-height: 1.25;
-  }
-
-  .subtitle {
-    font-size: 15px;
-    font-weight: 300;
-    color: var(--fg-muted);
-    line-height: 1.65;
-    text-wrap: balance;
-    margin-bottom: 36px;
-  }
-
-  .divider {
-    height: 1px;
-    background: var(--border);
-    margin-bottom: 28px;
-  }
-
-  .progress-section {
-    margin-bottom: 32px;
-    text-align: left;
-  }
-
-  .progress-label {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 12px;
-    color: var(--fg-muted);
-    margin-bottom: 10px;
-    font-family: 'DM Mono', monospace;
-  }
-
-  .progress-track {
-    height: 4px;
-    background: var(--border);
-    border-radius: 2px;
-    overflow: hidden;
-  }
-
-  .progress-bar {
-    height: 100%;
-    background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 60%, #a78bfa));
-    border-radius: 2px;
-    width: 72%;
-    animation: shimmer 2s ease-in-out infinite;
-    background-size: 200% 100%;
-  }
-
-  @keyframes shimmer {
-    0% { filter: brightness(1); }
-    50% { filter: brightness(1.25); }
-    100% { filter: brightness(1); }
-  }
-
-  .checklist {
-    list-style: none;
-    text-align: left;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin-bottom: 32px;
-  }
-
-  .checklist li {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    font-size: 14px;
-    color: var(--fg-muted);
-  }
-
-  .checklist li.done { color: var(--fg); }
-
-  .check-icon {
-    flex-shrink: 0;
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .check-icon.done {
-    background: color-mix(in srgb, #4ade80 15%, transparent);
-    border: 1px solid color-mix(in srgb, #4ade80 30%, transparent);
-  }
-
-  .check-icon.done svg { stroke: #4ade80; width: 11px; height: 11px; }
-
-  .check-icon.pending {
-    background: var(--accent-glow);
-    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
-  }
-
-  .check-icon.pending .dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-    animation: blink 1.4s ease-in-out infinite;
-  }
-
-  .check-icon.waiting {
-    background: var(--border);
-    border: 1px solid var(--border);
-  }
-  .check-icon.waiting .dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--fg-muted);
-  }
-
-  @keyframes blink {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.3; }
-  }
-
-  .eta {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    font-size: 13px;
-    color: var(--fg-muted);
-    padding: 14px 20px;
-    background: color-mix(in srgb, var(--warning) 8%, transparent);
-    border: 1px solid color-mix(in srgb, var(--warning) 20%, transparent);
-    border-radius: 10px;
-  }
-
-  .eta svg { stroke: var(--warning); flex-shrink: 0; }
-
-  .eta strong { color: var(--warning); font-weight: 500; }
-</style>
-
-<div class="card">
-  <div class="icon-wrap">
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-    </svg>
-  </div>
-
-  <div class="status-badge">
-    <span class="spinner"></span>
-    In Progress
-  </div>
-
-  <h1>We're doing some maintenance</h1>
-  <p class="subtitle">The system is temporarily offline while we apply updates and improvements. We'll be back up shortly.</p>
-
-  <div class="divider"></div>
-
-  <div class="progress-section">
-    <div class="progress-label">
-      <span>Overall progress</span>
-      <span>72%</span>
+        <div class="nav-item has-dropdown">
+          <span>More</span>
+          <svg class="chevron" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3.5L5 6.5L8 3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="dropdown-menu">
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">Proof of Reserves</span>
+              <span class="dropdown-desc">1:1 reserve verification</span>
+            </a>
+            <a href="withdraw.html" class="dropdown-link">
+              <span class="dropdown-title">MX Token</span>
+              <span class="dropdown-desc">Exclusive holder benefits</span>
+            </a>
+          </div>
+        </div>
+      </nav>
     </div>
-    <div class="progress-track">
-      <div class="progress-bar"></div>
+
+    <div class="nav-right">
+      <!-- <a href="withdraw.html" class="login-btn">Log In</a>
+      <a href="withdraw.html" class="signup-btn">Sign Up</a> -->
+      <div class="icon-actions">
+        <button type="button" class="nav-icon-btn" aria-label="Download app">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+        </button>
+        <button type="button" class="nav-icon-btn" aria-label="Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-controls">
+        <button type="button" class="hamburger-btn" id="mobileMenuBtn" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
     </div>
   </div>
+</header>
 
-  <ul class="checklist">
-    <li class="done">
-      <span class="check-icon done">
-        <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="2,6 5,9 10,3"/>
-        </svg>
-      </span>
-      Database backup complete
-    </li>
-    <li class="done">
-      <span class="check-icon done">
-        <svg viewBox="0 0 12 12" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="2,6 5,9 10,3"/>
-        </svg>
-      </span>
-      Core services updated
-    </li>
-    <li>
-      <span class="check-icon pending">
-        <span class="dot"></span>
-      </span>
-      Deploying new release
-    </li>
-    <li>
-      <span class="check-icon waiting">
-        <span class="dot"></span>
-      </span>
-      Final verification checks
-    </li>
+<!-- Mobile Drawer -->
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="drawer-header">
+    <button type="button" class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+  <div class="drawer-auth-buttons">
+    <!-- <a href="withdraw.html" class="signup-btn">Sign Up</a>
+    <a href="withdraw.html" class="login-btn">Log In</a> -->
+  </div>
+  <ul class="drawer-menu-list">
+    <li class="drawer-menu-item"><div class="drawer-menu-header"><span>Buy Crypto</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div><div class="drawer-submenu"><a href="withdraw.html">Quick Buy</a><a href="withdraw.html">P2P Trading</a><a href="withdraw.html">Third-Party</a></div></li>
+    <li class="drawer-menu-item"><div class="drawer-menu-header"><span>Markets</span></div></li>
+    <li class="drawer-menu-item"><div class="drawer-menu-header"><span>Trade</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div><div class="drawer-submenu"><a href="withdraw.html">Spot</a><a href="withdraw.html">Futures</a><a href="withdraw.html">Convert</a></div></li>
+    <li class="drawer-menu-item"><div class="drawer-menu-header"><span>Earn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div><div class="drawer-submenu"><a href="withdraw.html">Launchpool</a><a href="withdraw.html">Kickstarter</a><a href="withdraw.html">Savings</a></div></li>
+    <li class="drawer-menu-item"><div class="drawer-menu-header"><span>More</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></div><div class="drawer-submenu"><a href="withdraw.html">Proof of Reserves</a><a href="withdraw.html">MX Token</a></div></li>
   </ul>
-
-  <div class="eta">
-    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="16" height="16">
-      <circle cx="12" cy="12" r="10"/>
-      <polyline points="12,6 12,12 16,14"/>
-    </svg>
-    Estimated completion: <strong>30–45 minutes</strong>
-  </div>
 </div>
 
-</body></html>
+<!-- Mobile Bottom Tab Nav -->
+<nav class="mobile-bottom-nav">
+  <a href="withdraw.html" class="bottom-tab active">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+      <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h5v-4h4v4h5a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+    </svg>
+    <span>Home</span>
+  </a>
+  <a href="withdraw.html" class="bottom-tab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+      <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/>
+    </svg>
+    <span>Markets</span>
+  </a>
+  <a href="withdraw.html" class="bottom-tab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+      <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+    </svg>
+    <span>Trade</span>
+  </a>
+  <a href="withdraw.html" class="bottom-tab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+    </svg>
+    <span>Futures</span>
+  </a>
+  <a href="withdraw.html" class="bottom-tab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+      <path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/>
+    </svg>
+    <span>Assets</span>
+  </a>
+</nav>
+
+<!-- =========================================================
+     MAIN CONTENT
+     ========================================================= -->
+<main>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-left">
+        <h1 class="hero-title">BTC &amp; SOL Futures<br>Lower Fees 0%–0.01%</h1>
+
+        <!-- Desktop CTA Bar -->
+        <div class="hero-cta-bar desktop-only">
+          <div class="cta-input-wrap">
+            <svg class="cta-gift-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/>
+            </svg>
+            <span class="cta-input-text">Sign Up &amp; Get 10,000 USDT</span>
+          </div>
+          <a href="withdraw.html" class="cta-signup-pill">Withdraw Now</a>
+        </div>
+
+        <!-- App icon row (desktop) -->
+        <!-- <div class="hero-app-icons desktop-only">
+          <a href="withdraw.html" class="app-icon-btn" aria-label="Google">
+            <svg viewBox="0 0 24 24" width="20" height="20">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+            </svg>
+          </a>
+          <a href="withdraw.html" class="app-icon-btn" aria-label="Apple">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+          </a>
+          <a href="withdraw.html" class="app-icon-btn" aria-label="Download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </a>
+        </div> -->
+      </div>
+
+      <!-- Mobile Hero: video on top (180px), info block below -->
+      <div class="hero-mobile mobile-only">
+        <!-- Video section — fixed 180px tall, object-fit:contain so gift sits inside -->
+        <div class="banner-video-block">
+          <video
+            class="banner-video"
+            autoplay loop muted playsinline preload="auto"
+            poster="https://static.mocortech.com/image-host/index/placeholder_logo_lg_v2.bba8a3c0918b.webp"
+          >
+            <source src="https://public.mocortech.com/banner/F20260911192500855CzzmbZXkqTDI3K.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <!-- Info block — stacked below video, never overlaps -->
+        <div class="banner-surface">
+          <div class="banner-desc"><span class="gold">$10,000</span> New User Rewards</div>
+          <div class="banner-countdown">
+            <svg viewBox="0 0 12 12" width="13" height="13" fill="currentColor" style="color:#888;flex-shrink:0"><path fill-rule="evenodd" clip-rule="evenodd" d="M6 11C8.76142 11 11 8.76142 11 6C11 3.23858 8.76142 1 6 1C3.23858 1 1 3.23858 1 6C1 8.76142 3.23858 11 6 11ZM5 3.5H6V6.5H8.5V7.5H5V3.5Z"/></svg>
+            <span id="countdownTimer">Ends in 47:49:39</span>
+          </div>
+          <a href="withdraw.html" class="mobile-signup-pill">Withdraw Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Ticker -->
+  <div class="stats-ticker">
+    <div class="container stats-ticker-inner">
+      <div class="stats-ticker-item">
+        <div class="stats-ticker-value"><span class="stats-ticker-num">2,491</span></div>
+        <div class="stats-ticker-label">Trending Tokens</div>
+      </div>
+      <div class="stats-ticker-divider"></div>
+      <div class="stats-ticker-item">
+        <div class="stats-ticker-value"><span class="stats-ticker-num">1,000%</span><span class="stats-ticker-plus">+</span> </div>
+        <div class="stats-ticker-label">Airdrop Rewards</div>
+      </div>
+      <div class="stats-ticker-divider"></div>
+      <div class="stats-ticker-item">
+        <div class="stats-ticker-value"><span class="stats-ticker-no1">No. 1</span></div>
+        <div class="stats-ticker-label">Market Liquidity</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promo Video Section -->
+  <section class="promo-video-section">
+    <div class="promo-video-inner">
+      <div class="promo-video-device">
+        <div class="promo-video-viewport">
+          <video
+            id="promoVideo"
+            loop
+            muted
+            playsinline
+            preload="auto"
+            class="promo-video-el"
+            poster="https://static.mocortech.com/image-host/index/homepage-download-propaganda-poster.eebda5dfc5e2.jpg"
+          >
+            <source src="https://static.mocortech.com/image-host/index/homepage-download-propaganda-optimized.eebda552cb73.webm" type="video/webm">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Banner -->
+  <!-- <section class="stats-banner">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-laurels">
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+            <div class="stat-number">2,491</div>
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none" style="transform:scaleX(-1)"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stat-label">Trending Tokens</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-laurels">
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+            <div class="stat-number">1,000%+</div>
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none" style="transform:scaleX(-1)"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stat-label">APR Airdrop Rewards</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-laurels">
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+            <div class="stat-number">No. 1</div>
+            <svg viewBox="0 0 20 24" width="14" height="20" fill="none" style="transform:scaleX(-1)"><path d="M2 20C2 20 1 12 5 8C9 4 10 2 10 2C10 2 11 4 15 8C19 12 18 20 18 20" stroke="#4a9af5" stroke-width="1.5" fill="none"/><path d="M6 18C6 18 7 14 10 12M14 18C14 18 13 14 10 12" stroke="#4a9af5" stroke-width="1.5"/></svg>
+          </div>
+          <div class="stat-label">Market Liquidity</div>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Most Trending Tokens -->
+  <!-- <section class="tokens-section">
+    <div class="tokens-card">
+      <h2 class="section-title">Most Trending Tokens</h2>
+      <div class="tokens-subtitle">
+        <span class="tokens-count">1,307 Spot</span>, <span class="tokens-count futures">1,184 Futures</span>
+      </div>
+
+      <div class="tokens-filter">
+        <button class="filter-btn active" type="button">Hot</button>
+        <button class="filter-btn" type="button">New</button>
+        <button class="filter-btn" type="button">Gainers</button>
+        <button class="filter-btn" type="button">Losers</button>
+      </div>
+
+      <div class="tokens-list">
+        <a href="withdraw.html" class="token-row">
+          <div class="token-info">
+            <div class="token-icon btc">₿</div>
+            <div class="token-name">BTC/USDT</div>
+          </div>
+          <div class="token-price-col">
+            <div class="token-price">59,697.43</div>
+            <div class="token-change negative">-0.69%</div>
+          </div>
+        </a>
+        <a href="withdraw.html" class="token-row">
+          <div class="token-info">
+            <div class="token-icon eth">Ξ</div>
+            <div class="token-name">ETH/USDT</div>
+          </div>
+          <div class="token-price-col">
+            <div class="token-price">1,657.2</div>
+            <div class="token-change negative">-0.09%</div>
+          </div>
+        </a>
+        <a href="withdraw.html" class="token-row">
+          <div class="token-info">
+            <div class="token-icon gold">G</div>
+            <div class="token-name">GOLD(XAUT)/USDT</div>
+          </div>
+          <div class="token-price-col">
+            <div class="token-price">3,652.64</div>
+            <div class="token-change positive">+0.94%</div>
+          </div>
+        </a>
+        <a href="withdraw.html" class="token-row">
+          <div class="token-info">
+            <div class="token-icon zec">Z</div>
+            <div class="token-name">ZEC/USDT</div>
+          </div>
+          <div class="token-price-col">
+            <div class="token-price">726.85</div>
+            <div class="token-change negative">-1.95%</div>
+          </div>
+        </a>
+        <a href="withdraw.html" class="token-row">
+          <div class="token-info">
+            <div class="token-icon usdc">$</div>
+            <div class="token-name">USDC/USDT</div>
+          </div>
+          <div class="token-price-col">
+            <div class="token-price">1.0008</div>
+            <div class="token-change negative">-0.02%</div>
+          </div>
+        </a>
+      </div>
+
+      <a href="withdraw.html" class="view-more-link">View More &rsaquo;</a>
+      <div class="tokens-cta-wrap">
+        <a href="withdraw.html" class="blue-pill-btn large">Buy Crypto Now</a>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- New User Exclusive Events -->
+  <!-- <section class="events-section">
+    <div class="container">
+      <h2 class="section-title">New User Exclusive Events</h2>
+      <div class="events-grid">
+        <a href="withdraw.html" class="event-card">
+          <div class="event-icon-wrap"> -->
+            <!-- Stylized MEXC gift box illustration -->
+            <!-- <div class="event-box-icon gift-style">
+              <div class="box-top"></div>
+              <div class="box-body">
+                <span class="box-label">MEXC</span>
+              </div>
+            </div>
+          </div>
+          <h3 class="event-title">Sign up for USDT rewards</h3>
+          <div class="event-tag">Claim rewards easily</div>
+        </a> -->
+        <!-- <a href="withdraw.html" class="event-card">
+          <div class="event-icon-wrap">
+            <div class="event-box-icon dollar-style">
+              <span class="dollar-s">$</span>
+            </div>
+          </div>
+          <h3 class="event-title">Bigger rewards per new user</h3>
+          <div class="event-tag">0 fees, high returns</div>
+        </a>
+      </div> -->
+      <!-- <div style="text-align:center;margin-top:28px;">
+        <a href="withdraw.html" class="blue-pill-btn large">Claim Now</a>
+      </div>
+    </div>
+  </section> -->
+
+
+  
+  <section class="hot-rank-section mobile-only" style="padding-top: 50px;">
+    <div class="hot-rank-container">
+      <div class="hot-rank-title">
+        <span class="hot-rank-title-glow">M</span>ost Trending Tokens
+      </div>
+      <div class="hot-rank-sub">
+        <span>1,307</span> Spot, <span>1,184</span> Futures
+      </div>
+      <div class="hot-rank-tabs">
+        <button class="hot-rank-tab active" type="button">Hot</button>
+      </div>
+      <div class="hot-rank-list">
+
+        <a href="withdraw.html" class="hot-rank-item">
+          <div class="hot-rank-symbol-box">
+            <div class="hot-rank-icon"><img alt="BTC" src="https://public.mocortech.com/coin/F20250612182226438Ba037qttKoGcrm.png" loading="lazy"></div>
+            <span class="hot-rank-name">BTC/USDT</span>
+          </div>
+          <div class="hot-rank-price-box">
+            <span class="hot-rank-price">59,697.43</span>
+            <span class="hot-rank-change down">-0.69%</span>
+          </div>
+        </a>
+
+        <a href="withdraw.html" class="hot-rank-item">
+          <div class="hot-rank-symbol-box">
+            <div class="hot-rank-icon"><img alt="ETH" src="https://public.mocortech.com/coin/F20260804122808443J4xIQYfgHkrjvT.png" loading="lazy"></div>
+            <span class="hot-rank-name">ETH/USDT</span>
+          </div>
+          <div class="hot-rank-price-box">
+            <span class="hot-rank-price">1,657.2</span>
+            <span class="hot-rank-change down">-0.88%</span>
+          </div>
+        </a>
+
+        <a href="withdraw.html" class="hot-rank-item">
+          <div class="hot-rank-symbol-box">
+            <div class="hot-rank-icon"><img alt="GOLD" src="https://public.mocortech.com/coin/F202605221626407942GfvMCjxu3jhG6.png" loading="lazy"></div>
+            <span class="hot-rank-name">GOLD(XAUT)/USDT</span>
+          </div>
+          <div class="hot-rank-price-box">
+            <span class="hot-rank-price">3,652.64</span>
+            <span class="hot-rank-change up">+0.94%</span>
+          </div>
+        </a>
+
+        <a href="withdraw.html" class="hot-rank-item">
+          <div class="hot-rank-symbol-box">
+            <div class="hot-rank-icon"><img alt="ZEC" src="https://public.mocortech.com/coin/F20210517094810987JzUwFGGklzygV5.png" loading="lazy"></div>
+            <span class="hot-rank-name">ZEC/USDT</span>
+          </div>
+          <div class="hot-rank-price-box">
+            <span class="hot-rank-price">726.85</span>
+            <span class="hot-rank-change down">-1.95%</span>
+          </div>
+        </a>
+
+        <a href="withdraw.html" class="hot-rank-item">
+          <div class="hot-rank-symbol-box">
+            <div class="hot-rank-icon"><img alt="USDC" src="https://public.mocortech.com/coin/F20210517115017120C7qfEYqi96xl09.png" loading="lazy"></div>
+            <span class="hot-rank-name">USDC/USDT</span>
+          </div>
+          <div class="hot-rank-price-box">
+            <span class="hot-rank-price">1.0008</span>
+            <span class="hot-rank-change down">-0.02%</span>
+          </div>
+        </a>
+
+      </div>
+      <a href="withdraw.html" class="hot-rank-view-more">
+        <span>View More</span>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg>
+      </a>
+    </div>
+  </section>
+  <!-- Everyday Airdrops -->
+  <section class="airdrops-section">
+    <div class="airdrops-panel-wrap">
+      <div class="airdrops-panel">
+        <h2 class="section-title" style="text-align:center;margin-bottom:0;">Everyday Airdrops</h2>
+        <div class="airdrops-grid">
+          <!-- Launchpool -->
+          <a href="withdraw.html" class="airdrop-card">
+            <div class="airdrop-icon">
+              <img style="width: 32px; height: 32px;" src="https://static.mocortech.com/image-host/index/home-h5-airdrops-launchpool.1f4a2e287b3c.avif" alt="Launchpool" width="32" height="32" loading="lazy">
+            </div>
+            <div class="airdrop-apr">
+              1,000%+ APR
+              <svg class="info-icon" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><line x1="8" y1="7" x2="8" y2="8.5"/><circle cx="8" cy="10.5" r="0.5" fill="currentColor"/></svg>
+            </div>
+            <div class="airdrop-label">Launchpool <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg></div>
+          </a>
+          <!-- Kickstarter -->
+          <a href="withdraw.html" class="airdrop-card">
+            <div class="airdrop-icon">
+              <img style="width: 32px; height: 32px;" src="https://static.mocortech.com/image-host/index/home-h5-airdrops-kickstarter.c531a28eacd0.avif" alt="Kickstarter" width="32" height="32" loading="lazy">
+            </div>
+            <div class="airdrop-apr">
+              --% APR
+              <svg class="info-icon" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><line x1="8" y1="7" x2="8" y2="8.5"/><circle cx="8" cy="10.5" r="0.5" fill="currentColor"/></svg>
+            </div>
+            <div class="airdrop-label">Kickstarter <svg viewBox="0 0 24 24" width="10" height="10" fill="currentColor"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- See Us In The Wild -->
+  <section class="wild-section">
+    <div class="wild-bg-video">
+      <video autoplay loop muted playsinline preload="metadata" class="wild-bg-el">
+        <source src="https://static.mocortech.com/image-host/index/seeusinwild-bg-optimized.5e4c0ee8298e.webm" type="video/webm">
+      </video>
+      <div class="wild-bg-overlay"></div>
+    </div>
+    <div class="container wild-inner">
+      <h2 class="wild-title">MEXCmize Your Connections</h2>
+      <div class="wild-slider-wrap">
+        <div class="wild-track" id="wildTrack">
+          <div class="wild-card">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121351-compressed.ca54ede3964c.png" alt="MEXC @TOKEN2049 Singapore" loading="lazy">
+            <div class="wild-card-bar"><span>MEXC @TOKEN2049 Singapore</span></div>
+          </div>
+          <div class="wild-card">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121412-compressed.ca54ed68cc29.png" alt="Meet Vugar @BitcoinMENA" loading="lazy">
+            <div class="wild-card-bar"><span>Meet Vugar @BitcoinMENA</span></div>
+          </div>
+          <div class="wild-card">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121406-compressed.5e4c0e96a208.png" alt="MEXC VIP Party" loading="lazy">
+            <div class="wild-card-bar"><span>MEXC VIP Party</span></div>
+          </div>
+          <!-- duplicates for seamless loop -->
+          <div class="wild-card" aria-hidden="true">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121351-compressed.ca54ede3964c.png" alt="" loading="lazy">
+            <div class="wild-card-bar"><span>MEXC @TOKEN2049 Singapore</span></div>
+          </div>
+          <div class="wild-card" aria-hidden="true">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121412-compressed.ca54ed68cc29.png" alt="" loading="lazy">
+            <div class="wild-card-bar"><span>Meet Vugar @BitcoinMENA</span></div>
+          </div>
+          <div class="wild-card" aria-hidden="true">
+            <img src="https://static.mocortech.com/image-host/index/20260403-121406-compressed.5e4c0e96a208.png" alt="" loading="lazy">
+            <div class="wild-card-bar"><span>MEXC VIP Party</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="wild-cta-wrap">
+        <a href="withdraw.html" class="wild-explore-btn">
+          Explore More Events
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 011.414 0l8.5 8.5a1 1 0 010 1.414l-8.5 8.5a1 1 0 01-1.414-1.414L15.515 12 7.722 4.207a1 1 0 010-1.414z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent News / Events Cards -->
+  <!-- <section class="news-section">
+    <div class="news-card-wrap">
+      <div class="news-grid">
+        <a href="withdraw.html" class="news-card">
+          <div class="news-card-tag">TradFi</div>
+          <h3 class="news-card-title">$1M TradFi Flip Fest</h3>
+          <p class="news-card-sub">0-Fee &amp; Daily Flips</p>
+          <div class="news-card-img cards-img">
+            <svg viewBox="0 0 60 48" width="60" height="48" fill="none">
+              <rect x="2" y="8" width="36" height="40" rx="4" fill="#1a3a8f" stroke="#2d5be3" stroke-width="1"/>
+              <rect x="10" y="2" width="36" height="40" rx="4" fill="#2048c0" stroke="#3d6df0" stroke-width="1"/>
+              <text x="28" y="28" text-anchor="middle" fill="white" font-size="20" font-weight="bold">?</text>
+            </svg>
+          </div>
+        </a>
+        <a href="withdraw.html" class="news-card">
+          <div class="news-card-tag">Better Is Built</div>
+          <h3 class="news-card-title">MEXC Blue Friday: Celebrating You</h3>
+          <p class="news-card-sub">iPhone Duo, 1,000% APR boosters &amp; more</p>
+          <div class="news-card-img heart-img">
+            <svg viewBox="0 0 60 60" width="56" height="56" fill="none">
+              <rect width="60" height="60" rx="8" fill="#1a3a8f"/>
+              <text x="30" y="38" text-anchor="middle" fill="white" font-size="28">♥</text>
+              <text x="30" y="20" text-anchor="middle" fill="#4a90e2" font-size="8" font-weight="600">MEXC</text>
+            </svg>
+          </div>
+        </a>
+      </div>
+      <div class="news-ticker">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        <span>MEXC Cash Dividend Settlement for TPR and TT Stock Futures</span>
+        <a href="withdraw.html" class="ticker-more">View More →</a>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Xtremely Low Fees -->
+  <!-- <section class="fees-section">
+    <div class="fees-card">
+      <h2 class="section-title">Xtremely Low Fees</h2>
+      <div class="fees-tabs">
+        <button class="fee-tab active" type="button">Futures</button>
+        <button class="fee-tab" type="button">Spot</button>
+      </div>
+      <div class="fees-compare">
+        <div class="fee-col">
+          <div class="fee-label">Maker</div>
+          <div class="fee-value">--</div>
+        </div>
+        <div class="fee-divider"></div>
+        <div class="fee-col">
+          <div class="fee-label">Taker</div>
+          <div class="fee-value">--</div>
+        </div>
+      </div>
+      <div class="fee-bar-wrap">
+        <div class="fee-bar-track">
+          <div class="fee-bar-fill" style="width:0%"></div>
+          <div class="fee-bar-label">0%</div>
+          <div class="fee-bar-brand">MEXC</div>
+        </div>
+      </div>
+      <a href="withdraw.html" class="fee-discount-link">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/></svg>
+        Enjoy 20% off trading fees &rsaquo;
+      </a>
+    </div>
+  </section> -->
+
+  <!-- Comprehensive Liquidity -->
+  <!-- <section class="liquidity-section">
+    <div class="liquidity-card">
+      <h2 class="section-title">Comprehensive Liquidity</h2>
+      <div class="liquidity-bars">
+        <div class="liq-bar liq-label-row"><span class="liq-name-placeholder" style="width:120px;height:12px;background:#2a2a2a;border-radius:3px;display:inline-block;"></span></div>
+        <div class="liq-bar"><div style="height:10px;background:#1e3a6e;border-radius:3px;width:95%;"></div></div>
+        <div class="liq-bar"><div style="height:10px;background:#1a3060;border-radius:3px;width:88%;"></div></div>
+        <div class="liq-bar"><div style="height:10px;background:#162850;border-radius:3px;width:76%;"></div></div>
+        <div class="liq-bar"><div style="height:10px;background:#122040;border-radius:3px;width:65%;"></div></div>
+        <div class="liq-bar"><div style="height:10px;background:#0e1830;border-radius:3px;width:52%;"></div></div>
+        <div class="liq-bar"><div style="height:10px;background:#0a1020;border-radius:3px;width:40%;"></div></div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Most Trending Tokens (mobile hot rankings) — matches ksqApq MEXC source -->
+  
+
+  <!-- Three Security Measures -->
+  <section class="security-section">
+    <div class="container">
+      <h2 class="section-title">Three Major Measures to Safeguard Asset Security</h2>
+      <div class="security-cards">
+        <a href="withdraw.html" class="security-card">
+          <div class="security-icon">
+            <picture>
+              <source srcset="https://static.mocortech.com/image-host/web/icon-guard.ca54ed9734a3.webp" type="image/webp">
+              <img src="https://static.mocortech.com/image-host/web/icon-guard.ca54ed9734a3.webp" alt="Guardian Fund" width="80" height="80" loading="lazy">
+            </picture>
+          </div>
+          <div class="security-title">$100M Guardian Fund <svg class="sec-arrow" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg></div>
+          <p class="security-desc">Full and instant coverage for platform issues</p>
+        </a>
+        <div class="security-sep"></div>
+        <a href="withdraw.html" class="security-card">
+          <div class="security-icon">
+            <picture>
+              <source srcset="https://static.mocortech.com/image-host/index/20251210-185900.411ae096c49a.webp" type="image/webp">
+              <source srcset="https://static.mocortech.com/image-host/index/20251210-185900.411ae096c49a.avif" type="image/avif">
+              <img src="https://static.mocortech.com/image-host/index/20251210-185900.411ae096c49a.png" alt="Reserves" width="80" height="80" loading="lazy">
+            </picture>
+          </div>
+          <div class="security-title">Reserves Backed 1:1 and Beyond <svg class="sec-arrow" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg></div>
+          <p class="security-desc">Verified in real time and accessible at all times</p>
+        </a>
+        <div class="security-sep"></div>
+        <a href="withdraw.html" class="security-card">
+          <div class="security-icon">
+            <picture>
+              <source srcset="https://static.mocortech.com/image-host/index/20251210-185906.411ae0be6587.webp" type="image/webp">
+              <source srcset="https://static.mocortech.com/image-host/index/20251210-185906.411ae0be6587.avif" type="image/avif">
+              <img src="https://static.mocortech.com/image-host/index/20251210-185906.411ae0be6587.png" alt="Insurance Fund" width="80" height="80" loading="lazy">
+            </picture>
+          </div>
+          <div class="security-title">Futures Insurance Fund <svg class="sec-arrow" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg></div>
+          <p class="security-desc">Protection against market extremes</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Help Center / FAQ -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Help Center</h2>
+    </div>
+    <div class="faq-card">
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">1</div>
+            <h3 class="faq-question">What is crypto?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Cryptocurrency is a digital or virtual currency secured by cryptography, which makes it nearly impossible to counterfeit. Many cryptocurrencies are decentralized networks based on blockchain technology—a distributed ledger enforced by a network of computers.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">2</div>
+            <h3 class="faq-question">How do I trade crypto on MEXC?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Sign up for a MEXC account, complete identity verification, deposit funds, and navigate to the trading section to start buying and selling cryptocurrencies across 2,491+ spot and futures markets.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">3</div>
+            <h3 class="faq-question">Does MEXC offer zero-fee trading?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Yes! MEXC offers 0% maker fees on futures trading and extremely low taker fees of just 0.01%. Spot trading fees are also among the lowest in the industry at 0.1% or less with MX token discounts.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">4</div>
+            <h3 class="faq-question">What tokens are available on MEXC?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>MEXC lists over 2,491 tokens including BTC, ETH, SOL, BNB, XRP, and thousands of altcoins and new project launches. We're consistently one of the first exchanges to list trending new tokens.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">5</div>
+            <h3 class="faq-question">How can I earn rewards on MEXC?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Earn through our Launchpool (1,000%+ APR), Kickstarter voting campaigns, Savings products, and new user bonus programs offering up to $10,000 USDT in rewards when you sign up and complete tasks.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question-row">
+            <div class="faq-num">6</div>
+            <h3 class="faq-question">Why should I use MEXC?</h3>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>MEXC offers the widest token selection, ultra-low fees (0% maker on futures), 1:1 reserve proof, a $100M guardian fund for asset safety, everyday airdrops, and a beginner-friendly interface available on web and mobile.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="withdraw.html" class="faq-footer">
+        <span class="faq-footer-text">More Questions?</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:var(--content-secondary,#87909f)"><path fill-rule="evenodd" clip-rule="evenodd" d="M7.722 2.793a1 1 0 0 1 1.414 0l8.5 8.5a1 1 0 0 1 0 1.414l-8.5 8.5a1 1 0 0 1-1.414-1.414L15.515 12 7.722 4.207a1 1 0 0 1 0-1.414Z"/></svg>
+      </a>
+    </div><!-- end faq-card -->
+  </section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+
+       <a href="withdraw.html" class="brand-logo" aria-label="Home">
+        <img src="logo.svg" alt="Logo" height="22" style="display:block;">
+      
+      </a>
+    </div>
+
+    <div class="footer-links-grid">
+      <div class="footer-col">
+        <div class="footer-acc-item">
+          <button class="footer-acc-trigger" type="button">
+            <span>About</span>
+            <svg class="footer-acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="footer-acc-panel">
+            <ul class="footer-col-list">
+              <li><a href="withdraw.html">About Us</a></li>
+              <li><a href="withdraw.html">Careers</a></li>
+              <li><a href="withdraw.html">Press</a></li>
+              <li><a href="withdraw.html">Terms of Service</a></li>
+              <li><a href="withdraw.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-acc-item">
+          <button class="footer-acc-trigger" type="button">
+            <span>Products</span>
+            <svg class="footer-acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="footer-acc-panel">
+            <ul class="footer-col-list">
+              <li><a href="withdraw.html">Spot Trading</a></li>
+              <li><a href="withdraw.html">Futures Trading</a></li>
+              <li><a href="withdraw.html">P2P Trading</a></li>
+              <li><a href="withdraw.html">Convert</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-acc-item">
+          <button class="footer-acc-trigger" type="button">
+            <span>Partnerships</span>
+            <svg class="footer-acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="footer-acc-panel">
+            <ul class="footer-col-list">
+              <li><a href="withdraw.html">Affiliate Program</a></li>
+              <li><a href="withdraw.html">API Partners</a></li>
+              <li><a href="withdraw.html">Institutional</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-acc-item">
+          <button class="footer-acc-trigger" type="button">
+            <span>Resources</span>
+            <svg class="footer-acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="footer-acc-panel">
+            <ul class="footer-col-list">
+              <li><a href="withdraw.html">Learn</a></li>
+              <li><a href="withdraw.html">Blog</a></li>
+              <li><a href="withdraw.html">API Docs</a></li>
+              <li><a href="withdraw.html">Proof of Reserves</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <div class="footer-acc-item">
+          <button class="footer-acc-trigger" type="button">
+            <span>Legal &amp; Compliance</span>
+            <svg class="footer-acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="footer-acc-panel">
+            <ul class="footer-col-list">
+              <li><a href="withdraw.html">AML Policy</a></li>
+              <li><a href="withdraw.html">KYC Policy</a></li>
+              <li><a href="withdraw.html">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">©2026 MEXC. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="withdraw.html" class="social-icon-btn" aria-label="X/Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="withdraw.html" class="social-icon-btn" aria-label="Telegram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8l-1.69 7.96c-.12.57-.46.71-.93.44l-2.56-1.89-1.23 1.19c-.14.13-.25.25-.51.25l.18-2.6 4.72-4.26c.2-.18-.05-.28-.32-.1L7.6 14.47l-2.52-.79c-.54-.17-.55-.54.12-.8l9.84-3.79c.45-.17.84.11.6.91z"/></svg>
+        </a>
+        <a href="withdraw.html" class="social-icon-btn" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Mobile drawer toggle
+const menuBtn = document.getElementById('mobileMenuBtn');
+const drawer = document.getElementById('mobileDrawer');
+const closeBtn = document.getElementById('drawerCloseBtn');
+if (menuBtn && drawer && closeBtn) {
+  menuBtn.addEventListener('click', () => drawer.classList.add('open'));
+  closeBtn.addEventListener('click', () => drawer.classList.remove('open'));
+  document.addEventListener('click', (e) => {
+    if (drawer.classList.contains('open') && !drawer.contains(e.target) && e.target !== menuBtn) {
+      drawer.classList.remove('open');
+    }
+  });
+}
+
+// Drawer accordion
+document.querySelectorAll('.drawer-menu-header').forEach(header => {
+  const item = header.closest('.drawer-menu-item');
+  const submenu = item && item.querySelector('.drawer-submenu');
+  if (submenu) {
+    header.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.drawer-menu-item.open').forEach(el => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  }
+});
+
+// Footer accordion (mobile)
+document.querySelectorAll('.footer-acc-trigger').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.closest('.footer-acc-item');
+    item.classList.toggle('open');
+  });
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question-row').forEach(row => {
+  row.addEventListener('click', () => {
+    const item = row.closest('.faq-item');
+    item.classList.toggle('open');
+  });
+});
+
+// Fee tabs
+document.querySelectorAll('.fee-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.fee-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+
+// Token filter tabs
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+
+// Real-time countdown — target is 48 hours from page-load, persisted in sessionStorage
+(function() {
+  const STORAGE_KEY = 'mexc_promo_end';
+  const DURATION_MS = 48 * 60 * 60 * 1000; // 48 hours
+  let endTime = parseInt(sessionStorage.getItem(STORAGE_KEY), 10);
+  if (!endTime || endTime < Date.now()) {
+    endTime = Date.now() + DURATION_MS;
+    sessionStorage.setItem(STORAGE_KEY, endTime);
+  }
+
+  function tick() {
+    const el = document.getElementById('countdownTimer');
+    if (!el) return;
+    const remaining = Math.max(0, endTime - Date.now());
+    const h = String(Math.floor(remaining / 3600000)).padStart(2, '0');
+    const m = String(Math.floor((remaining % 3600000) / 60000)).padStart(2, '0');
+    const s = String(Math.floor((remaining % 60000) / 1000)).padStart(2, '0');
+    el.textContent = 'Ends in ' + h + ':' + m + ':' + s;
+    if (remaining > 0) setTimeout(tick, 1000);
+    else el.textContent = 'Offer expired';
+  }
+  tick();
+})();
+
+// Promo video: play when visible, pause when not
+(function() {
+  var vid = document.getElementById('promoVideo');
+  if (!vid) return;
+  // Try immediate autoplay first
+  var playPromise = vid.play();
+  if (playPromise !== undefined) {
+    playPromise.catch(function() {
+      // Autoplay blocked — use IntersectionObserver as fallback
+      var obs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) { vid.play(); }
+          else { vid.pause(); }
+        });
+      }, { threshold: 0.25 });
+      obs.observe(vid);
+    });
+  }
+  // Also wire up IntersectionObserver for tab switching / scroll away
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) { vid.play(); } else { vid.pause(); }
+    });
+  }, { threshold: 0.25 });
+  observer.observe(vid);
+})();
+</script>
+
+</body>
+</html>
